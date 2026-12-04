@@ -69,7 +69,9 @@ Enterprises, universities, and hospitals — any organization that runs on proce
 
 Sentinel AI is available by subscription. **Contact us for a demo and subscription pricing.**
 
-> *Contact details to be added by the owner before sharing this link.*
+Anthony Wade Ayres
+> tonywade1812@gmail.com
+
 
 ## About this repository
 
